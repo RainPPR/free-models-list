@@ -15,6 +15,11 @@
     "displayName": "Deepseek v4.1 Flash (LogFare)"
   },
   {
+    "id": "05c26077-fe51-5e2d-b1ba-0e6e248b857d",
+    "modelId": "deepseek-v3.2",
+    "displayName": "DeepSeek V3.2 (LogFare)"
+  },
+  {
     "id": "379aeded-98c4-5f38-92de-cb463b72ad25",
     "modelId": "deepseek-v4.1-flash-Jailbreak",
     "displayName": "DeepSeek V4.1 Flash Jailbreak (LogFare)"
