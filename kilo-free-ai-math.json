@@ -5,6 +5,11 @@
     "displayName": "Auto Free (Kilo)"
   },
   {
+    "id": "621263e5-becd-535a-b5be-535396c71e8d",
+    "modelId": "scaledown/toolcall:free",
+    "displayName": "ScaleDown: Toolcall (Kilo)"
+  },
+  {
     "id": "e28706ca-c65a-5751-83dd-a3749fdc93f8",
     "modelId": "baidu/ernie-5.5-flash-preview:free",
     "displayName": "Baidu: ERNIE-5.5-Flash-Preview (Kilo)",
@@ -14,12 +19,6 @@
     "id": "db0b125a-1ec1-5123-a868-74a2093621d5",
     "modelId": "liquid/lfm-3-1.7b:free",
     "displayName": "LiquidAI: LFM3-1.7B (Kilo)"
-  },
-  {
-    "id": "41660ec0-5aea-54bf-85c8-9304935c06ab",
-    "modelId": "particle-ai/particle-1:free",
-    "displayName": "Particle AI: Particle-1 (Kilo)",
-    "reasoningEffort": "max"
   },
   {
     "id": "93351ff7-390d-5676-9caa-57158c3fea95",

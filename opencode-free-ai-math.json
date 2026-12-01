@@ -16,12 +16,6 @@
     "displayName": "Iceman Free (OpenCode)"
   },
   {
-    "id": "e016c857-5a84-5798-9ed4-0b0cb30520df",
-    "modelId": "beam-free",
-    "displayName": "Beam Free (OpenCode)",
-    "reasoningEffort": "max"
-  },
-  {
     "id": "afb2474c-40cd-591e-9d85-12e1bff6968a",
     "modelId": "flint-40b-free",
     "displayName": "Flint 40B Free (OpenCode)",
