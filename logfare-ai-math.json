@@ -25,6 +25,11 @@
     "displayName": "DeepSeek V4.1 Flash Jailbreak (LogFare)"
   },
   {
+    "id": "99f54e32-e8bf-5f80-990e-9c87dcce8c56",
+    "modelId": "stealth/psychotic-killer",
+    "displayName": "Psychotic Killer (Stealth) (LogFare)"
+  },
+  {
     "id": "3b387ff4-2854-53f0-b973-b1153125e9ad",
     "modelId": "glm-5.3-flash",
     "displayName": "GLM 5.3 Flash (LogFare)"
