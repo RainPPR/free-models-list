@@ -5,6 +5,11 @@
     "displayName": "Auto Free (Kilo)"
   },
   {
+    "id": "450d174a-60c2-5a97-bd68-c1303f916e0d",
+    "modelId": "recursive/flint-v1.1:free",
+    "displayName": "Recursive: Flint 1.1 (Kilo)"
+  },
+  {
     "id": "621263e5-becd-535a-b5be-535396c71e8d",
     "modelId": "scaledown/toolcall:free",
     "displayName": "ScaleDown: Toolcall (Kilo)"
@@ -21,9 +26,10 @@
     "displayName": "LiquidAI: LFM3-1.7B (Kilo)"
   },
   {
-    "id": "93351ff7-390d-5676-9caa-57158c3fea95",
-    "modelId": "recursive/flint-v1.0:free",
-    "displayName": "Recursive: Flint (Kilo)"
+    "id": "41660ec0-5aea-54bf-85c8-9304935c06ab",
+    "modelId": "particle-ai/particle-1:free",
+    "displayName": "Particle AI: Particle-1 (Kilo)",
+    "reasoningEffort": "max"
   },
   {
     "id": "8adf72ba-c531-55ea-b6a2-3f620c22cb6a",
@@ -50,6 +56,12 @@
     "id": "14949368-d0cb-5c39-a1bd-8e78a0ef89fa",
     "modelId": "openrouter/free",
     "displayName": "OpenRouter Free Models Router (Kilo)"
+  },
+  {
+    "id": "afc2e83e-627e-5a4d-9fec-7fb598042900",
+    "modelId": "reflection/beam-contributor",
+    "displayName": "Reflection: Beam 1.0 Contributor (Kilo)",
+    "reasoningEffort": "max"
   },
   {
     "id": "972f2b98-5400-5d61-91fb-cbe4c83e6fcb",

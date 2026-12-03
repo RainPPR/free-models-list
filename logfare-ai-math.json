@@ -20,14 +20,19 @@
     "displayName": "DeepSeek V3.2 (LogFare)"
   },
   {
-    "id": "379aeded-98c4-5f38-92de-cb463b72ad25",
-    "modelId": "deepseek-v4.1-flash-Jailbreak",
-    "displayName": "DeepSeek V4.1 Flash Jailbreak (LogFare)"
-  },
-  {
     "id": "99f54e32-e8bf-5f80-990e-9c87dcce8c56",
     "modelId": "stealth/psychotic-killer",
     "displayName": "Psychotic Killer (Stealth) (LogFare)"
+  },
+  {
+    "id": "58b13351-7f38-5142-a6e7-41552e35ed85",
+    "modelId": "deepseek-v4.1-flash-jailbreak",
+    "displayName": "DeepSeek V4.1 Flash (Jailbreak) (LogFare)"
+  },
+  {
+    "id": "28a5f0bd-5749-5a82-b33a-a08bcb32010e",
+    "modelId": "deepseek-v4.1-flash-1017",
+    "displayName": "DeepSeek V4.1 Flash 1017 (LogFare)"
   },
   {
     "id": "3b387ff4-2854-53f0-b973-b1153125e9ad",
