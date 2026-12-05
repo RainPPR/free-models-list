@@ -33,20 +33,5 @@
     "id": "28a5f0bd-5749-5a82-b33a-a08bcb32010e",
     "modelId": "deepseek-v4.1-flash-1017",
     "displayName": "DeepSeek V4.1 Flash 1017 (LogFare)"
-  },
-  {
-    "id": "3b387ff4-2854-53f0-b973-b1153125e9ad",
-    "modelId": "glm-5.3-flash",
-    "displayName": "GLM 5.3 Flash (LogFare)"
-  },
-  {
-    "id": "8e442719-cdf5-5ff3-8b73-5c38be0d1ce1",
-    "modelId": "tencent/hy4-flash",
-    "displayName": "Hy4 Flash (LogFare)"
-  },
-  {
-    "id": "3945dbe2-8257-5765-844c-44108fba5149",
-    "modelId": "kimi-k3.1-pro",
-    "displayName": "Kimi K3.1 Pro (LogFare)"
   }
 ]
