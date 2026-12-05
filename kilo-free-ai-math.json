@@ -5,6 +5,12 @@
     "displayName": "Auto Free (Kilo)"
   },
   {
+    "id": "8ea0314b-0fd6-5889-8c2d-debe0ce2ec09",
+    "modelId": "stealth/tinsel-alpha",
+    "displayName": "Tinsel Alpha (Kilo)",
+    "reasoningEffort": "max"
+  },
+  {
     "id": "450d174a-60c2-5a97-bd68-c1303f916e0d",
     "modelId": "recursive/flint-v1.1:free",
     "displayName": "Recursive: Flint 1.1 (Kilo)"

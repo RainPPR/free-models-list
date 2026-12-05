@@ -48,5 +48,17 @@
     "modelId": "seaglass-alpha-free",
     "displayName": "Seaglass Alpha Free (OpenCode)",
     "reasoningEffort": "max"
+  },
+  {
+    "id": "1b580767-6132-53ad-aa66-27ddd49189fe",
+    "modelId": "subq-savant-1.4-free",
+    "displayName": "SubQ Savant 1.4 Free (OpenCode)",
+    "reasoningEffort": "max"
+  },
+  {
+    "id": "cd386b59-d30b-527e-8764-45702eb9203a",
+    "modelId": "tinsel-alpha-free",
+    "displayName": "Tinsel Alpha Free (OpenCode)",
+    "reasoningEffort": "max"
   }
 ]
