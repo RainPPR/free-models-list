@@ -21,12 +21,6 @@
     "displayName": "ScaleDown: Toolcall (Kilo)"
   },
   {
-    "id": "e28706ca-c65a-5751-83dd-a3749fdc93f8",
-    "modelId": "baidu/ernie-5.5-flash-preview:free",
-    "displayName": "Baidu: ERNIE-5.5-Flash-Preview (Kilo)",
-    "reasoningEffort": "high"
-  },
-  {
     "id": "db0b125a-1ec1-5123-a868-74a2093621d5",
     "modelId": "liquid/lfm-3-1.7b:free",
     "displayName": "LiquidAI: LFM3-1.7B (Kilo)"
