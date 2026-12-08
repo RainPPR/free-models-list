@@ -33,5 +33,10 @@
     "id": "28a5f0bd-5749-5a82-b33a-a08bcb32010e",
     "modelId": "deepseek-v4.1-flash-1017",
     "displayName": "DeepSeek V4.1 Flash 1017 (LogFare)"
+  },
+  {
+    "id": "3945dbe2-8257-5765-844c-44108fba5149",
+    "modelId": "kimi-k3.1-pro",
+    "displayName": "Kimi K3.1 Pro (LogFare)"
   }
 ]
