@@ -25,11 +25,6 @@
     "displayName": "GPT-6 Luna (LogFare)"
   },
   {
-    "id": "3f357e03-54a5-51d0-992d-0f0bd0f318f9",
-    "modelId": "glm-5.3",
-    "displayName": "GLM 5.3 (LogFare)"
-  },
-  {
     "id": "99f54e32-e8bf-5f80-990e-9c87dcce8c56",
     "modelId": "stealth/psychotic-killer",
     "displayName": "Psychotic Killer (Stealth) (LogFare)"
