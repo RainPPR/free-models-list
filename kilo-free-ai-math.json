@@ -26,12 +26,6 @@
     "displayName": "LiquidAI: LFM3-1.7B (Kilo)"
   },
   {
-    "id": "41660ec0-5aea-54bf-85c8-9304935c06ab",
-    "modelId": "particle-ai/particle-1:free",
-    "displayName": "Particle AI: Particle-1 (Kilo)",
-    "reasoningEffort": "max"
-  },
-  {
     "id": "8adf72ba-c531-55ea-b6a2-3f620c22cb6a",
     "modelId": "nvidia/nemotron-3.5-super-vl:free",
     "displayName": "NVIDIA: Nemotron 3.5 Super VL (Kilo)"
