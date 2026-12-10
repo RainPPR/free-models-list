@@ -16,12 +16,6 @@
     "displayName": "Iceman Free (OpenCode)"
   },
   {
-    "id": "afb2474c-40cd-591e-9d85-12e1bff6968a",
-    "modelId": "flint-40b-free",
-    "displayName": "Flint 40B Free (OpenCode)",
-    "reasoningEffort": "max"
-  },
-  {
     "id": "f0883a96-446f-5fbd-a762-d770c849780a",
     "modelId": "nemotron-3.5-super-vl-free",
     "displayName": "Nemotron 3.5 Super VL Free (OpenCode)",
@@ -60,5 +54,10 @@
     "modelId": "muse-ember-1.1-free",
     "displayName": "Muse Ember 1.1 Free (OpenCode)",
     "reasoningEffort": "max"
+  },
+  {
+    "id": "49a28d12-69b5-549a-b35f-be8eca5540bd",
+    "modelId": "flint-v1.1-free",
+    "displayName": "Flint 1.1 Free (OpenCode)"
   }
 ]
