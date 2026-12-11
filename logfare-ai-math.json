@@ -20,6 +20,16 @@
     "displayName": "DeepSeek V3.2 (LogFare)"
   },
   {
+    "id": "e193beee-0f6c-59e6-830f-ddf4d6e9aed8",
+    "modelId": "qwen-3.8-27b",
+    "displayName": "Qwen 3.8 27b (LogFare)"
+  },
+  {
+    "id": "b0eac1bb-55f9-54c7-958d-7f84f5f770c2",
+    "modelId": "claude-fable-5-1",
+    "displayName": "Claude Fable 5.1 (LogFare)"
+  },
+  {
     "id": "00535fd7-ff48-52b9-ba99-163cdaecce99",
     "modelId": "noctis-auto",
     "displayName": "Noctis Auto (LogFare)"
@@ -40,8 +50,23 @@
     "displayName": "DeepSeek V4.1 Flash 1017 (LogFare)"
   },
   {
-    "id": "3945dbe2-8257-5765-844c-44108fba5149",
-    "modelId": "kimi-k3.1-pro",
-    "displayName": "Kimi K3.1 Pro (LogFare)"
+    "id": "afe3af8e-5d68-593a-b52f-297371d467cf",
+    "modelId": "openai/gpt-6-luna",
+    "displayName": "GPT-6 Luna (LogFare)"
+  },
+  {
+    "id": "49bc1766-2c72-57e7-99e2-f6a3585933b6",
+    "modelId": "muse-ember-1.1",
+    "displayName": "Muse Ember 1.1 (LogFare)"
+  },
+  {
+    "id": "61ecb8d3-3dad-5abd-8786-0f10458039c5",
+    "modelId": "s4il",
+    "displayName": "Le S4IL Model (LogFare)"
+  },
+  {
+    "id": "6005abed-4107-5af2-a234-b05dff7981ee",
+    "modelId": "amazon/ergo-1.0",
+    "displayName": "Amazon Ergo (LogFare)"
   }
 ]
