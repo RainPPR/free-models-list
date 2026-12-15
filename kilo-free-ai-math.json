@@ -5,6 +5,12 @@
     "displayName": "Auto Free (Kilo)"
   },
   {
+    "id": "59d13e5b-d788-5a0a-86ca-7d3a392fa204",
+    "modelId": "upstage/solar-mini-4-5-free",
+    "displayName": "Upstage: Solar Mini 4.5 (Kilo)",
+    "reasoningEffort": "high"
+  },
+  {
     "id": "2b8c94d3-05c9-5878-9e41-ab615b7e2dee",
     "modelId": "meta/muse-ember-1.1:free",
     "displayName": "Meta: Muse Ember 1.1 (Kilo)",
@@ -53,21 +59,9 @@
     "displayName": "OpenRouter Free Models Router (Kilo)"
   },
   {
-    "id": "afc2e83e-627e-5a4d-9fec-7fb598042900",
-    "modelId": "reflection/beam-contributor",
-    "displayName": "Reflection: Beam 1.0 Contributor (Kilo)",
-    "reasoningEffort": "max"
-  },
-  {
     "id": "972f2b98-5400-5d61-91fb-cbe4c83e6fcb",
     "modelId": "stealth/glyph-cluster",
     "displayName": "Glyph Cluster (Kilo)",
     "reasoningEffort": "xhigh"
-  },
-  {
-    "id": "59d13e5b-d788-5a0a-86ca-7d3a392fa204",
-    "modelId": "upstage/solar-mini-4-5-free",
-    "displayName": "Upstage: Solar Mini 4.5 (Kilo)",
-    "reasoningEffort": "high"
   }
 ]
