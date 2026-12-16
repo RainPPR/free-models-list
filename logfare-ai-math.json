@@ -40,6 +40,11 @@
     "displayName": "DeepSeek V4.1 Flash 1017 (LogFare)"
   },
   {
+    "id": "6f7dd97e-62a7-5d71-bdc2-6c981fd57239",
+    "modelId": "gpt-3.5-turbo",
+    "displayName": "gpt-3.5-turbo (LogFare)"
+  },
+  {
     "id": "49bc1766-2c72-57e7-99e2-f6a3585933b6",
     "modelId": "muse-ember-1.1",
     "displayName": "Muse Ember 1.1 (LogFare)"

@@ -16,12 +16,6 @@
     "displayName": "ScaleDown: Toolcall Fast (Kilo)"
   },
   {
-    "id": "2b8c94d3-05c9-5878-9e41-ab615b7e2dee",
-    "modelId": "meta/muse-ember-1.1:free",
-    "displayName": "Meta: Muse Ember 1.1 (Kilo)",
-    "reasoningEffort": "max"
-  },
-  {
     "id": "450d174a-60c2-5a97-bd68-c1303f916e0d",
     "modelId": "recursive/flint-v1.1:free",
     "displayName": "Recursive: Flint 1.1 (Kilo)"
