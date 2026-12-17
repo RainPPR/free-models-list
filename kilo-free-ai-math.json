@@ -31,6 +31,12 @@
     "displayName": "NVIDIA: Nemotron 3.5 Super VL (Kilo)"
   },
   {
+    "id": "ad5e3d05-488b-56a5-9260-3781c2a33fb7",
+    "modelId": "~z-ai/glm-latest:free",
+    "displayName": "Z.ai: GLM Latest (Kilo)",
+    "reasoningEffort": "max"
+  },
+  {
     "id": "592d754d-cc37-568a-a754-487b30992935",
     "modelId": "z-ai/glm-5.3:free",
     "displayName": "Z.ai: GLM 5.3 (Kilo)",
