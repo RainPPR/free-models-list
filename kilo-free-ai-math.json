@@ -16,6 +16,11 @@
     "displayName": "ScaleDown: Toolcall Fast (Kilo)"
   },
   {
+    "id": "82d9694c-2ecb-5334-ab0c-57760d7e3c5e",
+    "modelId": "~recursive/flint-latest:free",
+    "displayName": "Recursive: Flint Latest (Kilo)"
+  },
+  {
     "id": "450d174a-60c2-5a97-bd68-c1303f916e0d",
     "modelId": "recursive/flint-v1.1:free",
     "displayName": "Recursive: Flint 1.1 (Kilo)"
