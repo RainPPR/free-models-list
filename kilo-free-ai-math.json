@@ -11,6 +11,11 @@
     "reasoningEffort": "high"
   },
   {
+    "id": "a43954ec-61cb-58ce-9aaa-2165be9dab53",
+    "modelId": "scaledown/toolcall-fast:free",
+    "displayName": "ScaleDown: Toolcall Fast (Kilo)"
+  },
+  {
     "id": "82d9694c-2ecb-5334-ab0c-57760d7e3c5e",
     "modelId": "~recursive/flint-latest:free",
     "displayName": "Recursive: Flint Latest (Kilo)"
@@ -24,6 +29,11 @@
     "id": "621263e5-becd-535a-b5be-535396c71e8d",
     "modelId": "scaledown/toolcall:free",
     "displayName": "ScaleDown: Toolcall (Kilo)"
+  },
+  {
+    "id": "db0b125a-1ec1-5123-a868-74a2093621d5",
+    "modelId": "liquid/lfm-3-1.7b:free",
+    "displayName": "LiquidAI: LFM3-1.7B (Kilo)"
   },
   {
     "id": "8adf72ba-c531-55ea-b6a2-3f620c22cb6a",
