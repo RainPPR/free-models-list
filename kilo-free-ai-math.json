@@ -11,6 +11,12 @@
     "reasoningEffort": "high"
   },
   {
+    "id": "0ffdaec4-7614-5151-99cb-74278e08a179",
+    "modelId": "prime-intellect/intellect-4:free",
+    "displayName": "Prime Intellect: INTELLECT-4 (Kilo)",
+    "reasoningEffort": "max"
+  },
+  {
     "id": "a43954ec-61cb-58ce-9aaa-2165be9dab53",
     "modelId": "scaledown/toolcall-fast:free",
     "displayName": "ScaleDown: Toolcall Fast (Kilo)"
