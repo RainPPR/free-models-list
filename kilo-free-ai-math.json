@@ -68,6 +68,12 @@
     "displayName": "OpenRouter Free Models Router (Kilo)"
   },
   {
+    "id": "afc2e83e-627e-5a4d-9fec-7fb598042900",
+    "modelId": "reflection/beam-contributor",
+    "displayName": "Reflection: Beam 1.0 Contributor (Kilo)",
+    "reasoningEffort": "max"
+  },
+  {
     "id": "972f2b98-5400-5d61-91fb-cbe4c83e6fcb",
     "modelId": "stealth/glyph-cluster",
     "displayName": "Glyph Cluster (Kilo)",
