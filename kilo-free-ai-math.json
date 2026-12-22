@@ -17,11 +17,6 @@
     "reasoningEffort": "max"
   },
   {
-    "id": "a43954ec-61cb-58ce-9aaa-2165be9dab53",
-    "modelId": "scaledown/toolcall-fast:free",
-    "displayName": "ScaleDown: Toolcall Fast (Kilo)"
-  },
-  {
     "id": "82d9694c-2ecb-5334-ab0c-57760d7e3c5e",
     "modelId": "~recursive/flint-latest:free",
     "displayName": "Recursive: Flint Latest (Kilo)"
