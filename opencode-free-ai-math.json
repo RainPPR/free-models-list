@@ -38,12 +38,6 @@
     "reasoningEffort": "high"
   },
   {
-    "id": "1b580767-6132-53ad-aa66-27ddd49189fe",
-    "modelId": "subq-savant-1.4-free",
-    "displayName": "SubQ Savant 1.4 Free (OpenCode)",
-    "reasoningEffort": "max"
-  },
-  {
     "id": "2414e0c5-b2e5-5cd8-a162-f07cb0861a2a",
     "modelId": "muse-ember-1.1-free",
     "displayName": "Muse Ember 1.1 Free (OpenCode)",
